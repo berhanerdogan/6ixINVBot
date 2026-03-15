@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets (never commit these)
+.env
+.env.local
+.env.*.local
+.ckey
+*.pem
+
+# Build output
+frontend/tgbot_web/dist/
+
+# OS and editor
+.DS_Store
+*.log
+.idea/
+.vscode/
+*.swp
+*.swo
+
+credentials.json
