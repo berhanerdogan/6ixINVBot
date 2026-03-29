@@ -1,5 +1,13 @@
 # 6ixINVBot
 
+![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=flat&logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-Vite-61DAFB?style=flat&logo=react&logoColor=black)
+![Express](https://img.shields.io/badge/Express-5.x-000000?style=flat&logo=express&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-Bot%20%2B%20Web%20App-26A5E4?style=flat&logo=telegram&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-API%20v4-34A853?style=flat&logo=google-sheets&logoColor=white)
+![Render](https://img.shields.io/badge/Hosted%20on-Render-46E3B7?style=flat&logo=render&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=flat)
+
 A Telegram bot with a Web App for tracking inventory mismatches and managing stock. Staff submit end-of-shift counts through an in-Telegram form; the admin reviews and pushes updates directly to Google Sheets.
 
 ---
